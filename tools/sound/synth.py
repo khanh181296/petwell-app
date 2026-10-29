@@ -290,17 +290,35 @@ jobs = dict(
 
 # ---------------- notification chime ----------------
 
-def marimba(freq, dur=0.9):
-    """A warm wooden bar: soft attack, rounded tone, short gentle ring"""
-    return bar(freq, dur, ((1, 1.0, 7), (4.0, 0.22, 22), (10.0, 0.05, 45)))
+def squeak(pitch=1.0, dur=0.14):
+    """A rubber toy squeak: a bright tone that bends sharply up with a little wobble"""
+    n = int(dur * SR); out = []; phase = 0.0
+    for i in range(n):
+        t = i / SR; x = t / dur
+        f = pitch * (950 + 650 * math.sin(math.pi * 0.5 * min(1, x * 1.6))) * (1 + 0.03 * math.sin(2 * math.pi * 38 * t))
+        phase += 2 * math.pi * f / SR
+        tone = math.sin(phase) + 0.35 * math.sin(2 * phase) + 0.12 * math.sin(3 * phase)
+        env = min(1, i / (0.008 * SR)) * (1 - x) ** 0.8
+        out.append(tone * env)
+    return out
+
+def bell_tinkle(seed=11, hits=6):
+    """A collar bell: quick, slightly random metallic tings that fade away"""
+    rnd = random.Random(seed); tr = Track(0.9)
+    t = 0.0
+    for k in range(hits):
+        f = 2600 * (1 + rnd.uniform(-0.04, 0.04))
+        ting = bar(f, 0.35, ((1, 1, 16), (1.52, 0.6, 22), (2.43, 0.35, 30), (3.9, 0.15, 40)))
+        tr.add(t, ting, 0.5 * (0.82 ** k), wrap=False)
+        t += 0.045 + rnd.uniform(0, 0.03)
+    return tr.buf
 
 def notify_chime():
-    """Petwell's notification: a bright, friendly three-note marimba rise and a soft sparkle"""
-    tr = Track(1.3)
-    for k, m in enumerate((79, 83, 86)):
-        tr.add(k * 0.11, marimba(midi(m)), 0.55, wrap=False)
-    tr.add(0.33, marimba(midi(91), 1.0), 0.4, wrap=False)
-    tr.add(0.4, bar(midi(98), 0.8, ((1, 0.6, 6), (2.76, 0.2, 10))), 0.16, wrap=False)
+    """Petwell's notification: two squeaky-toy squeaks and a jingling collar bell"""
+    tr = Track(1.2)
+    tr.add(0.0, squeak(1.0), 0.55, wrap=False)
+    tr.add(0.17, squeak(1.18, 0.16), 0.55, wrap=False)
+    tr.add(0.4, bell_tinkle(), 0.9, wrap=False)
     return tr
 
 jobs.update(sfx_notify=notify_chime)
