@@ -12,6 +12,8 @@ Khi dùng {{APP}}, bạn đồng ý với các điều khoản này.
 
 Mọi thông tin về sức khoẻ, dinh dưỡng hay vận động trong ứng dụng chỉ là hướng dẫn chung, không phải lời khuyên y tế. Hãy hỏi bác sĩ hoặc chuyên gia trước khi thay đổi chế độ ăn, tập luyện hay chăm sóc sức khoẻ, nhất là khi bạn đang mang thai, có bệnh lý hoặc chăm sóc trẻ nhỏ.
 
+Petwell giúp bạn nhớ việc chăm sóc thú cưng; ứng dụng không phải lời khuyên thú y và không phải thiết bị y tế. Lịch tiêm phòng, tẩy giun, nhỏ gáy trị ve và khám định kỳ tuỳ thuộc vào từng bé, nơi bạn sống và loại thuốc, nên hãy đặt lịch theo hướng dẫn của bác sĩ thú y. Tuổi quy đổi sang tuổi người chỉ là ước tính. Danh sách thực phẩm cần tránh dựa trên khuyến cáo của ASPCA và AVMA và chưa đầy đủ. Nếu thú cưng có dấu hiệu không khoẻ hoặc có thể đã ăn phải thứ có hại, hãy liên hệ bác sĩ thú y ngay.
+
 ## Nội dung
 
 Chữ, thiết kế, biểu tượng và âm thanh trong ứng dụng thuộc về Wellbits Studio hoặc được dùng theo giấy phép (xem Cài đặt → Giấy phép mã nguồn mở).
