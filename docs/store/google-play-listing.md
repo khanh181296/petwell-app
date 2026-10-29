@@ -24,6 +24,7 @@ Use it as a pet care app, dog care tracker, cat care planner, vaccine reminder, 
 
 ✅ DAILY ROUTINE
 • Feeding, fresh water, walks, litter box, play, brushing, medicine
+• Reminders at the times you choose, e.g. feeding at 7:00 and 18:00, with a cute squeaky-toy chime
 • Tap to tick, hold to undo, and see your care streak grow
 • Every pet starts with a routine you can change
 
@@ -64,6 +65,7 @@ Dùng như ứng dụng chăm sóc thú cưng, sổ chăm chó, sổ chăm mèo,
 
 ✅ VIỆC HẰNG NGÀY
 • Cho ăn, thay nước, dắt đi dạo, dọn cát, chơi đùa, chải lông, cho uống thuốc
+• Nhắc đúng giờ bạn chọn, ví dụ cho ăn lúc 7:00 và 18:00, với tiếng chuông lục lạc dễ thương
 • Chạm để đánh dấu, giữ để bỏ, xem chuỗi ngày chăm tăng dần
 • Mỗi bé có sẵn lịch việc gợi ý, tuỳ chỉnh thoải mái
 
@@ -104,6 +106,7 @@ Todo lo que necesita tu mascota, en un solo lugar alegre. Petwell lleva la rutin
 
 ✅ RUTINA DIARIA
 • Comida, agua fresca, paseos, arenero, juego, cepillado y medicinas
+• Avisos a las horas que elijas, como la comida a las 7:00 y a las 18:00
 • Toca para marcar, mantén para deshacer y mira crecer tu racha
 • Cada mascota empieza con una rutina que puedes cambiar
 
@@ -144,6 +147,7 @@ Petwell organiza cuidados; no es consejo veterinario. Fija vacunas y medicinas c
 
 ✅ 하루 일과
 • 밥, 물 갈기, 산책, 화장실, 놀이, 빗질, 약
+• 원하는 시간에 알림, 예: 아침 7시·저녁 6시 밥 시간
 • 눌러서 체크, 길게 눌러 취소, 연속 기록이 쌓여요
 • 아이마다 바꿀 수 있는 기본 일과 제공
 
@@ -184,6 +188,7 @@ Petwell은 케어 정리 도구이며 수의학적 조언이 아니에요. 예�
 
 ✅ 毎日のお世話
 • ごはん、お水、散歩、トイレ、遊び、ブラッシング、お薬
+• 決めた時間にお知らせ（例：ごはん7:00と18:00）
 • タップでチェック、長押しで取り消し、連続日数がのびる
 • 1匹ずつ変えられるお世話リスト
 
@@ -224,6 +229,7 @@ Petwellはお世話の管理ツールで、獣医学的アドバイスではあ�
 
 ✅ 日常照顾
 • 喂食、换水、遛狗、猫砂、陪玩、梳毛、喂药
+• 按你设定的时间提醒，例如 7:00 和 18:00 喂食
 • 点按打卡，长按撤销，看连续天数不断增加
 • 每只宠物都有可修改的日常清单
 
