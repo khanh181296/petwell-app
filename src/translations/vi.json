@@ -18,8 +18,10 @@
     "servings_other": "{{count}} người ăn"
   },
   "tabs": {
-    "home": "Trang chủ",
-    "settings": "Cài đặt"
+    "home": "Hôm nay",
+    "settings": "Cài đặt",
+    "care": "Lịch nhắc",
+    "pets": "Thú cưng"
   },
   "settings": {
     "title": "Cài đặt",
@@ -49,8 +51,9 @@
     "deleteDataMessage": "Toàn bộ dữ liệu và cài đặt trên máy này sẽ bị xoá và không khôi phục được."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Đến giờ rồi nè. Chạm để mở app."
+    "title": "Chăm thú cưng hôm nay 🐾",
+    "more_other": "và {{count}} việc khác",
+    "birthday": "🎂 Hôm nay là sinh nhật {{name}}!"
   },
   "validation": {
     "required": "Không được để trống"
@@ -162,8 +165,8 @@
   },
   "welcome": {
     "languageTitle": "Chào mừng tới {{app}}",
-    "languageHint": "Công cụ nhỏ cho mỗi ngày nhẹ nhàng hơn. Chọn ngôn ngữ của bạn.",
-    "remindersHint": "Nhắc nhẹ mỗi ngày",
+    "languageHint": "Thú cưng vui khoẻ mỗi ngày. Chọn ngôn ngữ nhé.",
+    "remindersHint": "Nhắc buổi sáng vào ngày đến hạn tiêm phòng, nhỏ gáy hay đi khám",
     "next": "Tiếp tục",
     "start": "Bắt đầu thôi!"
   },
@@ -188,13 +191,198 @@
     "noEmail": "Hòm thư góp ý chưa được thiết lập.",
     "noMailApp": "Không tìm thấy ứng dụng email. Gửi cho tụi mình qua {{email}}"
   },
-  "home": {
-    "title": "Xin chào! 👋",
-    "hint": "Đây là nhà của {{app}}. Mọi app Wellbits đều bắt đầu từ đây."
-  },
   "meals": {
     "breakfast": "Bữa sáng",
     "lunch": "Bữa trưa",
     "dinner": "Bữa tối"
-  }
+  },
+  "today": {
+    "welcomeTitle": "Chào mừng! 🐾",
+    "welcomeHint": "Thêm chó, mèo hay bất kỳ bé cưng nào để theo dõi việc hằng ngày, lịch nhắc sức khoẻ và cân nặng ở một chỗ.",
+    "alreadyDone": "Việc này hôm nay đã xong rồi",
+    "allDone": "{{name}} đã được chăm đủ hôm nay! 🎉",
+    "undone": "Đã bỏ một lần đánh dấu",
+    "happy": "Xong hết rồi, bé vui lắm! 💖",
+    "progress": "Đã làm {{done}}/{{total}} việc hôm nay",
+    "streak_other": "{{count}} ngày liên tiếp",
+    "birthdayToday_other": "Chúc mừng sinh nhật {{name}}! Tròn {{count}} tuổi 🎉",
+    "birthdaySoon_other": "Còn {{count}} ngày nữa là sinh nhật {{name}}",
+    "tasks": "Việc hôm nay",
+    "editTasks": "Sửa việc",
+    "tickHint": "Chạm để đánh dấu · giữ để bỏ",
+    "noTasks": "Chưa có việc hằng ngày. Chạm để thêm cho ăn, dắt đi dạo…",
+    "upcoming": "Sắp tới",
+    "noUpcoming": "Không có lịch nào trong 7 ngày tới."
+  },
+  "tasks": {
+    "feed": "Cho ăn",
+    "water": "Thay nước",
+    "walk": "Dắt đi dạo",
+    "litter": "Dọn cát",
+    "play": "Chơi đùa",
+    "brush": "Chải lông",
+    "meds": "Cho uống thuốc",
+    "clean": "Dọn chuồng",
+    "custom": "Việc khác"
+  },
+  "careKinds": {
+    "vaccine": "Tiêm phòng",
+    "deworm": "Tẩy giun",
+    "flea": "Nhỏ gáy trị ve, bọ chét",
+    "vet": "Khám thú y",
+    "grooming": "Cắt tỉa lông",
+    "bath": "Tắm",
+    "nails": "Cắt móng",
+    "dental": "Vệ sinh răng",
+    "meds": "Dùng thuốc",
+    "custom": "Khác"
+  },
+  "care": {
+    "doneToast": "Xong! Đã hẹn lần tiếp theo 👍",
+    "add": "Lịch nhắc",
+    "late_other": "Trễ {{count}} ngày",
+    "today": "Hôm nay",
+    "inDays_other": "Còn {{count}} ngày",
+    "done": "Xong",
+    "title": "Lịch nhắc",
+    "suggest": "Lịch thường gặp cho {{name}}",
+    "suggestHint": "Chạm để thêm, rồi chọn ngày theo lịch bác sĩ thú y đã hẹn.",
+    "groups": {
+      "overdue": "Quá hạn",
+      "week": "7 ngày tới",
+      "later": "Sau này"
+    },
+    "every_other": "{{count}} ngày/lần",
+    "empty": "Chưa có lịch nhắc. Thêm tiêm phòng, nhỏ gáy hay lịch khám để không bao giờ quên.",
+    "emptyNoPets": "Hãy thêm thú cưng trước."
+  },
+  "species": {
+    "dog": "Chó",
+    "cat": "Mèo",
+    "rabbit": "Thỏ",
+    "hamster": "Hamster",
+    "guineaPig": "Chuột lang",
+    "bird": "Chim",
+    "fish": "Cá",
+    "turtle": "Rùa"
+  },
+  "coats": {
+    "ginger": "Vàng cam",
+    "cream": "Kem",
+    "brown": "Nâu",
+    "grey": "Xám",
+    "black": "Đen",
+    "white": "Trắng"
+  },
+  "sexes": {
+    "female": "Bé cái",
+    "male": "Bé đực",
+    "unknown": "Chưa rõ"
+  },
+  "petEdit": {
+    "nameRequired": "Đặt tên cho bé nhé",
+    "birthInvalid": "Hãy chọn ngày sinh trong quá khứ",
+    "saved": "Đã lưu",
+    "added": "Chào mừng {{name}}! 🐾",
+    "removeConfirm": "Xoá {{name}}?",
+    "removeHint": "Việc hằng ngày, lịch nhắc, cân nặng và lịch sử của bé cũng sẽ bị xoá.",
+    "titleEdit": "Sửa thông tin",
+    "titleNew": "Thú cưng mới",
+    "saveEdit": "Lưu thay đổi",
+    "save": "Thêm thú cưng",
+    "remove": "Xoá thú cưng",
+    "name": "Tên",
+    "namePlaceholder": "VD: Mochi",
+    "species": "Loài",
+    "coat": "Màu lông",
+    "sex": "Giới tính",
+    "breed": "Giống (không bắt buộc)",
+    "breedPlaceholder": "VD: Corgi, mèo Anh lông ngắn",
+    "knowBirth": "Biết ngày sinh",
+    "birth": "Ngày sinh"
+  },
+  "passport": {
+    "title": "Hộ chiếu thú cưng",
+    "age": "Tuổi",
+    "humanAge": "Tuổi người",
+    "humanYears_other": "~{{count}} tuổi",
+    "weight": "Cân nặng"
+  },
+  "age": {
+    "months_other": "{{count}} tháng",
+    "years_other": "{{count}} tuổi"
+  },
+  "pets": {
+    "title": "Thú cưng của tôi",
+    "add": "Thêm thú cưng",
+    "addHint": "Chó, mèo, thỏ, hamster, chim, cá, rùa"
+  },
+  "reminder": {
+    "titleRequired": "Đặt tên cho lịch nhắc nhé",
+    "saved": "Đã lưu lịch nhắc",
+    "removeConfirm": "Xoá lịch nhắc này?",
+    "titleEdit": "Sửa lịch nhắc",
+    "titleNew": "Lịch nhắc mới",
+    "save": "Lưu lịch nhắc",
+    "pet": "Cho bé",
+    "kind": "Loại",
+    "titleLabel": "Tên",
+    "titleOptional": "Tên (không bắt buộc)",
+    "titlePlaceholder": "VD: Tiêm dại nhắc lại",
+    "due": "Ngày đến hạn",
+    "repeat": "Lặp lại",
+    "once": "Một lần",
+    "notes": "Ghi chú",
+    "notesPlaceholder": "Tên thuốc, liều, phòng khám…",
+    "vetHint": "Lịch tiêm phòng, tẩy giun và nhỏ gáy nên theo hướng dẫn của bác sĩ thú y, vì tuỳ từng bé và từng loại thuốc."
+  },
+  "task": {
+    "titleNew": "Việc hằng ngày mới",
+    "titleEdit": "Sửa việc",
+    "titleRequired": "Đặt tên cho việc này nhé",
+    "saved": "Đã lưu",
+    "removeConfirm": "Xoá việc này?",
+    "save": "Lưu việc",
+    "kind": "Việc",
+    "titleLabel": "Tên",
+    "titleOptional": "Tên (không bắt buộc)",
+    "titlePlaceholder": "VD: Dạo buổi tối",
+    "times": "Số lần mỗi ngày",
+    "less": "Bớt",
+    "more": "Thêm"
+  },
+  "pet": {
+    "missing": "Không tìm thấy thú cưng",
+    "weightInvalid": "Nhập cân nặng theo kg",
+    "weightSaved": "Đã lưu cân nặng",
+    "undoConfirm": "Hoàn tác?",
+    "undoHint": "Lịch nhắc sẽ trở về như trước khi bạn bấm Xong.",
+    "undo": "Hoàn tác",
+    "edit": "Sửa hồ sơ",
+    "routine": "Việc hằng ngày",
+    "addTask": "Thêm việc",
+    "timesADay_other": "{{count}} lần/ngày",
+    "weight": "Cân nặng",
+    "weightLabel": "Cân nặng (kg)",
+    "addWeight": "Thêm",
+    "history": "Lịch sử chăm sóc",
+    "dangerTitle": "Tuyệt đối không cho ăn",
+    "dangerHint": "Theo khuyến cáo của ASPCA và AVMA; danh sách chưa đầy đủ. Nếu bé lỡ ăn phải thứ có hại, hãy gọi bác sĩ thú y ngay."
+  },
+  "danger": {
+    "chocolate": "🍫 Sô-cô-la",
+    "grapes": "🍇 Nho, nho khô",
+    "onion": "🧅 Hành, tỏi",
+    "xylitol": "🍬 Xylitol (kẹo cao su không đường)",
+    "alcohol": "🍺 Rượu bia",
+    "caffeine": "☕ Cà phê, trà",
+    "macadamia": "🌰 Hạt mắc ca",
+    "cookedBones": "🦴 Xương đã nấu chín",
+    "lilies": "🌷 Hoa ly (kể cả phấn hoa)",
+    "rawDough": "🍞 Bột bánh sống có men",
+    "avocado": "🥑 Bơ (quả)",
+    "iceberg": "🥬 Xà lách búp",
+    "salt": "🧂 Đồ ăn mặn"
+  },
+  "legalNote": "Chỉ là mẹo chăm sóc chung, không phải lời khuyên thú y. Petwell không phải thiết bị y tế. Luôn làm theo hướng dẫn của bác sĩ thú y."
 }

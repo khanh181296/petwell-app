@@ -17,8 +17,10 @@
     "servings_other": "{{count}} 人份"
   },
   "tabs": {
-    "home": "首页",
-    "settings": "设置"
+    "home": "今天",
+    "settings": "设置",
+    "care": "提醒",
+    "pets": "宠物"
   },
   "settings": {
     "title": "设置",
@@ -48,8 +50,9 @@
     "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。"
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "你的每日时刻到了，点击打开。"
+    "title": "今天的宠物护理 🐾",
+    "more_other": "还有 {{count}} 项",
+    "birthday": "🎂 今天是{{name}}的生日！"
   },
   "validation": {
     "required": "此项为必填"
@@ -161,8 +164,8 @@
   },
   "welcome": {
     "languageTitle": "欢迎来到 {{app}}",
-    "languageHint": "让每天更轻松的小工具。请选择语言。",
-    "remindersHint": "每天一次温柔提醒",
+    "languageHint": "让毛孩子每天健康快乐。请选择语言。",
+    "remindersHint": "在疫苗、驱虫或看兽医的日子早上提醒一次",
     "next": "下一步",
     "start": "开始吧！"
   },
@@ -187,13 +190,198 @@
     "noEmail": "意见箱尚未设置。",
     "noMailApp": "找不到邮件应用，请发送到 {{email}}"
   },
-  "home": {
-    "title": "你好！👋",
-    "hint": "这里是 {{app}} 的家。每个 Wellbits 应用都从这里开始。"
-  },
   "meals": {
     "breakfast": "早餐",
     "lunch": "午餐",
     "dinner": "晚餐"
-  }
+  },
+  "today": {
+    "welcomeTitle": "欢迎！🐾",
+    "welcomeHint": "添加你的狗狗、猫咪或其他宠物，把日常照顾、健康提醒和体重放在一个地方。",
+    "alreadyDone": "今天已经做完了",
+    "allDone": "{{name}}今天都照顾好啦！🎉",
+    "undone": "已取消一次打卡",
+    "happy": "今天都完成了，毛孩子很开心！💖",
+    "progress": "今天完成 {{done}}/{{total}}",
+    "streak_other": "连续 {{count}} 天",
+    "birthdayToday_other": "{{name}}生日快乐！今天满 {{count}} 岁 🎉",
+    "birthdaySoon_other": "还有 {{count}} 天就是{{name}}的生日",
+    "tasks": "今天",
+    "editTasks": "编辑日常",
+    "tickHint": "点按打卡 · 长按撤销",
+    "noTasks": "还没有日常任务，点按添加喂食、遛狗等。",
+    "upcoming": "即将到来",
+    "noUpcoming": "未来 7 天没有安排。"
+  },
+  "tasks": {
+    "feed": "喂食",
+    "water": "换水",
+    "walk": "遛狗",
+    "litter": "清理猫砂",
+    "play": "陪玩",
+    "brush": "梳毛",
+    "meds": "喂药",
+    "clean": "清理笼子",
+    "custom": "其他"
+  },
+  "careKinds": {
+    "vaccine": "疫苗",
+    "deworm": "驱虫",
+    "flea": "防跳蚤蜱虫",
+    "vet": "体检",
+    "grooming": "美容",
+    "bath": "洗澡",
+    "nails": "剪指甲",
+    "dental": "清洁牙齿",
+    "meds": "用药",
+    "custom": "其他"
+  },
+  "care": {
+    "doneToast": "完成！已设好下次日期 👍",
+    "add": "提醒",
+    "late_other": "晚了 {{count}} 天",
+    "today": "今天",
+    "inDays_other": "{{count}} 天后",
+    "done": "完成",
+    "title": "提醒",
+    "suggest": "{{name}}常见的护理",
+    "suggestHint": "点一个，再填上兽医给的日期。",
+    "groups": {
+      "overdue": "已过期",
+      "week": "未来 7 天",
+      "later": "以后"
+    },
+    "every_other": "每 {{count}} 天",
+    "empty": "还没有提醒。添加疫苗、驱虫或看兽医，再也不会忘。",
+    "emptyNoPets": "请先添加宠物。"
+  },
+  "species": {
+    "dog": "狗狗",
+    "cat": "猫咪",
+    "rabbit": "兔子",
+    "hamster": "仓鼠",
+    "guineaPig": "豚鼠",
+    "bird": "鸟",
+    "fish": "鱼",
+    "turtle": "乌龟"
+  },
+  "coats": {
+    "ginger": "橘色",
+    "cream": "奶油色",
+    "brown": "棕色",
+    "grey": "灰色",
+    "black": "黑色",
+    "white": "白色"
+  },
+  "sexes": {
+    "female": "女孩",
+    "male": "男孩",
+    "unknown": "不确定"
+  },
+  "petEdit": {
+    "nameRequired": "给宠物起个名字吧",
+    "birthInvalid": "请选择过去的日期",
+    "saved": "已保存",
+    "added": "欢迎你，{{name}}！🐾",
+    "removeConfirm": "删除{{name}}？",
+    "removeHint": "它的日常、提醒、体重和记录也会被删除。",
+    "titleEdit": "编辑宠物",
+    "titleNew": "新宠物",
+    "saveEdit": "保存修改",
+    "save": "添加宠物",
+    "remove": "删除宠物",
+    "name": "名字",
+    "namePlaceholder": "例如：麻糬",
+    "species": "种类",
+    "coat": "毛色",
+    "sex": "性别",
+    "breed": "品种（可选）",
+    "breedPlaceholder": "例如：柯基",
+    "knowBirth": "知道生日",
+    "birth": "生日"
+  },
+  "passport": {
+    "title": "宠物护照",
+    "age": "年龄",
+    "humanAge": "人类年龄",
+    "humanYears_other": "约 {{count}} 岁",
+    "weight": "体重"
+  },
+  "age": {
+    "months_other": "{{count}} 个月",
+    "years_other": "{{count}} 岁"
+  },
+  "pets": {
+    "title": "我的宠物",
+    "add": "添加宠物",
+    "addHint": "狗、猫、兔子、仓鼠、鸟、鱼、乌龟"
+  },
+  "reminder": {
+    "titleRequired": "给提醒起个名字",
+    "saved": "提醒已保存",
+    "removeConfirm": "删除这条提醒？",
+    "titleEdit": "编辑提醒",
+    "titleNew": "新提醒",
+    "save": "保存提醒",
+    "pet": "对象",
+    "kind": "类型",
+    "titleLabel": "名称",
+    "titleOptional": "名称（可选）",
+    "titlePlaceholder": "例如：狂犬疫苗加强",
+    "due": "日期",
+    "repeat": "重复",
+    "once": "一次",
+    "notes": "备注",
+    "notesPlaceholder": "药名、剂量、医院…",
+    "vetHint": "疫苗、驱虫和防跳蚤的时间因宠物和药品而异，请遵循兽医的安排。"
+  },
+  "task": {
+    "titleNew": "新日常任务",
+    "titleEdit": "编辑任务",
+    "titleRequired": "给任务起个名字",
+    "saved": "已保存",
+    "removeConfirm": "删除这个任务？",
+    "save": "保存任务",
+    "kind": "任务",
+    "titleLabel": "名称",
+    "titleOptional": "名称（可选）",
+    "titlePlaceholder": "例如：晚上遛狗",
+    "times": "每天次数",
+    "less": "减少",
+    "more": "增加"
+  },
+  "pet": {
+    "missing": "找不到这只宠物",
+    "weightInvalid": "请输入公斤体重",
+    "weightSaved": "体重已保存",
+    "undoConfirm": "撤销？",
+    "undoHint": "提醒会恢复到标记完成之前的样子。",
+    "undo": "撤销",
+    "edit": "编辑资料",
+    "routine": "日常照顾",
+    "addTask": "任务",
+    "timesADay_other": "每天 {{count}} 次",
+    "weight": "体重",
+    "weightLabel": "体重（kg）",
+    "addWeight": "添加",
+    "history": "护理记录",
+    "dangerTitle": "千万不要喂",
+    "dangerHint": "依据 ASPCA 和 AVMA 指南，并非完整清单。如果宠物吃了有害的东西，请立即联系兽医。"
+  },
+  "danger": {
+    "chocolate": "🍫 巧克力",
+    "grapes": "🍇 葡萄、葡萄干",
+    "onion": "🧅 洋葱、大蒜",
+    "xylitol": "🍬 木糖醇（无糖口香糖）",
+    "alcohol": "🍺 酒精",
+    "caffeine": "☕ 咖啡、茶",
+    "macadamia": "🌰 夏威夷果",
+    "cookedBones": "🦴 煮熟的骨头",
+    "lilies": "🌷 百合（连花粉）",
+    "rawDough": "🍞 含酵母的生面团",
+    "avocado": "🥑 牛油果",
+    "iceberg": "🥬 球生菜",
+    "salt": "🧂 太咸的食物"
+  },
+  "legalNote": "仅为一般护理建议，并非兽医意见。Petwell 不是医疗器械。请始终遵循兽医的建议。"
 }

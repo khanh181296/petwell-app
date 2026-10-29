@@ -18,8 +18,10 @@
     "servings_other": "{{count}} porciones"
   },
   "tabs": {
-    "home": "Inicio",
-    "settings": "Ajustes"
+    "home": "Hoy",
+    "settings": "Ajustes",
+    "care": "Recordatorios",
+    "pets": "Mascotas"
   },
   "settings": {
     "title": "Ajustes",
@@ -49,8 +51,10 @@
     "deleteDataMessage": "Todos tus datos y ajustes de este teléfono se borrarán y no se podrán recuperar."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Es tu momento del día. Toca para abrir."
+    "title": "Cuidados de hoy 🐾",
+    "more_one": "y {{count}} más",
+    "more_other": "y {{count}} más",
+    "birthday": "🎂 ¡Hoy es el cumpleaños de {{name}}!"
   },
   "validation": {
     "required": "Este campo es obligatorio"
@@ -162,8 +166,8 @@
   },
   "welcome": {
     "languageTitle": "Bienvenido a {{app}}",
-    "languageHint": "Pequeñas herramientas para un día más fácil. Elige tu idioma.",
-    "remindersHint": "Un recordatorio diario suave",
+    "languageHint": "Mascotas felices y sanas, día a día. Elige tu idioma.",
+    "remindersHint": "Un aviso por la mañana los días de vacunas, antiparasitarios o veterinario",
     "next": "Siguiente",
     "start": "¡Vamos!"
   },
@@ -188,13 +192,208 @@
     "noEmail": "El buzón aún no está configurado.",
     "noMailApp": "No hay app de correo. Escríbenos a {{email}}"
   },
-  "home": {
-    "title": "¡Hola! 👋",
-    "hint": "Aquí vive {{app}}. Toda app de Wellbits empieza aquí."
-  },
   "meals": {
     "breakfast": "Desayuno",
     "lunch": "Almuerzo",
     "dinner": "Cena"
-  }
+  },
+  "today": {
+    "welcomeTitle": "¡Bienvenido! 🐾",
+    "welcomeHint": "Añade tu perro, gato o cualquier mascota y lleva su día, sus recordatorios de salud y su peso en un solo lugar.",
+    "alreadyDone": "Esto ya está hecho hoy",
+    "allDone": "¡{{name}} tiene todo hecho hoy! 🎉",
+    "undone": "Se quitó una marca",
+    "happy": "¡Todo hecho hoy, mascota feliz! 💖",
+    "progress": "{{done}} de {{total}} hechas hoy",
+    "streak_one": "{{count}} día seguido",
+    "streak_other": "{{count}} días seguidos",
+    "birthdayToday_one": "¡Feliz cumpleaños {{name}}! Cumple {{count}} año 🎉",
+    "birthdayToday_other": "¡Feliz cumpleaños {{name}}! Cumple {{count}} años 🎉",
+    "birthdaySoon_one": "El cumpleaños de {{name}} es en {{count}} día",
+    "birthdaySoon_other": "El cumpleaños de {{name}} es en {{count}} días",
+    "tasks": "Hoy",
+    "editTasks": "Editar rutina",
+    "tickHint": "Toca para marcar · mantén para deshacer",
+    "noTasks": "Aún no hay tareas diarias. Toca para añadir comidas, paseos y más.",
+    "upcoming": "Próximamente",
+    "noUpcoming": "Nada pendiente en la próxima semana."
+  },
+  "tasks": {
+    "feed": "Comida",
+    "water": "Agua fresca",
+    "walk": "Paseo",
+    "litter": "Arenero",
+    "play": "Juego",
+    "brush": "Cepillado",
+    "meds": "Medicina",
+    "clean": "Limpiar jaula",
+    "custom": "Otra"
+  },
+  "careKinds": {
+    "vaccine": "Vacuna",
+    "deworm": "Desparasitación",
+    "flea": "Pulgas y garrapatas",
+    "vet": "Revisión veterinaria",
+    "grooming": "Peluquería",
+    "bath": "Baño",
+    "nails": "Corte de uñas",
+    "dental": "Limpieza dental",
+    "meds": "Medicina",
+    "custom": "Otro"
+  },
+  "care": {
+    "doneToast": "¡Hecho! Ya está la próxima fecha 👍",
+    "add": "Recordatorio",
+    "late_one": "{{count}} día de retraso",
+    "late_other": "{{count}} días de retraso",
+    "today": "Hoy",
+    "inDays_one": "En {{count}} día",
+    "inDays_other": "En {{count}} días",
+    "done": "Hecho",
+    "title": "Recordatorios",
+    "suggest": "Habitual para {{name}}",
+    "suggestHint": "Toca uno y pon la fecha que te dio tu veterinario.",
+    "groups": {
+      "overdue": "Atrasados",
+      "week": "Próximos 7 días",
+      "later": "Más adelante"
+    },
+    "every_one": "Cada {{count}} día",
+    "every_other": "Cada {{count}} días",
+    "empty": "Aún no hay recordatorios. Añade vacunas, antiparasitarios o visitas para no olvidar ninguna.",
+    "emptyNoPets": "Primero añade una mascota."
+  },
+  "species": {
+    "dog": "Perro",
+    "cat": "Gato",
+    "rabbit": "Conejo",
+    "hamster": "Hámster",
+    "guineaPig": "Cobaya",
+    "bird": "Pájaro",
+    "fish": "Pez",
+    "turtle": "Tortuga"
+  },
+  "coats": {
+    "ginger": "Canela",
+    "cream": "Crema",
+    "brown": "Marrón",
+    "grey": "Gris",
+    "black": "Negro",
+    "white": "Blanco"
+  },
+  "sexes": {
+    "female": "Hembra",
+    "male": "Macho",
+    "unknown": "No sé"
+  },
+  "petEdit": {
+    "nameRequired": "Ponle un nombre a tu mascota",
+    "birthInvalid": "Elige una fecha de nacimiento pasada",
+    "saved": "Guardado",
+    "added": "¡Bienvenido, {{name}}! 🐾",
+    "removeConfirm": "¿Quitar a {{name}}?",
+    "removeHint": "También se borrarán su rutina, recordatorios, pesos e historial.",
+    "titleEdit": "Editar mascota",
+    "titleNew": "Nueva mascota",
+    "saveEdit": "Guardar cambios",
+    "save": "Añadir mascota",
+    "remove": "Quitar mascota",
+    "name": "Nombre",
+    "namePlaceholder": "p. ej. Mochi",
+    "species": "Especie",
+    "coat": "Color del pelo",
+    "sex": "Sexo",
+    "breed": "Raza (opcional)",
+    "breedPlaceholder": "p. ej. Corgi",
+    "knowBirth": "Sé su cumpleaños",
+    "birth": "Fecha de nacimiento"
+  },
+  "passport": {
+    "title": "Pasaporte",
+    "age": "Edad",
+    "humanAge": "Edad humana",
+    "humanYears_one": "~{{count}} año",
+    "humanYears_other": "~{{count}} años",
+    "weight": "Peso"
+  },
+  "age": {
+    "months_one": "{{count}} mes",
+    "months_other": "{{count}} meses",
+    "years_one": "{{count}} año",
+    "years_other": "{{count}} años"
+  },
+  "pets": {
+    "title": "Mis mascotas",
+    "add": "Añadir mascota",
+    "addHint": "Perros, gatos, conejos, hámsteres, pájaros, peces y tortugas"
+  },
+  "reminder": {
+    "titleRequired": "Ponle un nombre al recordatorio",
+    "saved": "Recordatorio guardado",
+    "removeConfirm": "¿Borrar este recordatorio?",
+    "titleEdit": "Editar recordatorio",
+    "titleNew": "Nuevo recordatorio",
+    "save": "Guardar",
+    "pet": "Para",
+    "kind": "Tipo",
+    "titleLabel": "Nombre",
+    "titleOptional": "Nombre (opcional)",
+    "titlePlaceholder": "p. ej. Refuerzo de rabia",
+    "due": "Fecha",
+    "repeat": "Repetir",
+    "once": "Una vez",
+    "notes": "Notas",
+    "notesPlaceholder": "Producto, dosis, clínica…",
+    "vetHint": "Sigue el calendario de tu veterinario para vacunas, desparasitación y pulgas: depende de tu mascota y del producto."
+  },
+  "task": {
+    "titleNew": "Nueva tarea diaria",
+    "titleEdit": "Editar tarea",
+    "titleRequired": "Ponle un nombre a la tarea",
+    "saved": "Guardado",
+    "removeConfirm": "¿Borrar esta tarea?",
+    "save": "Guardar tarea",
+    "kind": "Tarea",
+    "titleLabel": "Nombre",
+    "titleOptional": "Nombre (opcional)",
+    "titlePlaceholder": "p. ej. Paseo de la tarde",
+    "times": "Veces al día",
+    "less": "Menos",
+    "more": "Más"
+  },
+  "pet": {
+    "missing": "Mascota no encontrada",
+    "weightInvalid": "Escribe el peso en kilos",
+    "weightSaved": "Peso guardado",
+    "undoConfirm": "¿Deshacer?",
+    "undoHint": "El recordatorio vuelve a como estaba antes de marcarlo.",
+    "undo": "Deshacer",
+    "edit": "Editar perfil",
+    "routine": "Rutina diaria",
+    "addTask": "Tarea",
+    "timesADay_one": "{{count}} vez al día",
+    "timesADay_other": "{{count}} veces al día",
+    "weight": "Peso",
+    "weightLabel": "Peso (kg)",
+    "addWeight": "Añadir",
+    "history": "Historial de cuidados",
+    "dangerTitle": "Nunca le des",
+    "dangerHint": "Según la ASPCA y la AVMA; no es una lista completa. Si comió algo dañino, llama a tu veterinario enseguida."
+  },
+  "danger": {
+    "chocolate": "🍫 Chocolate",
+    "grapes": "🍇 Uvas y pasas",
+    "onion": "🧅 Cebolla y ajo",
+    "xylitol": "🍬 Xilitol (chicle sin azúcar)",
+    "alcohol": "🍺 Alcohol",
+    "caffeine": "☕ Café y té",
+    "macadamia": "🌰 Nueces de macadamia",
+    "cookedBones": "🦴 Huesos cocinados",
+    "lilies": "🌷 Lirios (incluso el polen)",
+    "rawDough": "🍞 Masa cruda con levadura",
+    "avocado": "🥑 Aguacate",
+    "iceberg": "🥬 Lechuga iceberg",
+    "salt": "🧂 Comida salada"
+  },
+  "legalNote": "Consejos generales, no es consejo veterinario. Petwell no es un dispositivo médico. Sigue siempre a tu veterinario."
 }

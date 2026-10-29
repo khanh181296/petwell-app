@@ -17,8 +17,10 @@
     "servings_other": "{{count}}人分"
   },
   "tabs": {
-    "home": "ホーム",
-    "settings": "設定"
+    "home": "今日",
+    "settings": "設定",
+    "care": "お知らせ",
+    "pets": "ペット"
   },
   "settings": {
     "title": "設定",
@@ -48,8 +50,9 @@
     "deleteDataMessage": "この端末のすべてのデータと設定が削除され、元に戻せません。"
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "今日の時間です。タップして開きましょう。"
+    "title": "今日のペットケア 🐾",
+    "more_other": "ほか{{count}}件",
+    "birthday": "🎂 今日は{{name}}の誕生日！"
   },
   "validation": {
     "required": "必須項目です"
@@ -161,8 +164,8 @@
   },
   "welcome": {
     "languageTitle": "{{app}}へようこそ",
-    "languageHint": "毎日を少し楽にする小さな道具。言語を選んでください。",
-    "remindersHint": "毎日のやさしいリマインダー",
+    "languageHint": "毎日げんきなペットとの暮らしを。言語を選んでください。",
+    "remindersHint": "ワクチン、ノミ・ダニ予防、通院の日の朝にお知らせ",
     "next": "次へ",
     "start": "はじめよう！"
   },
@@ -187,13 +190,198 @@
     "noEmail": "ご意見箱はまだ設定されていません。",
     "noMailApp": "メールアプリが見つかりません。{{email}} までお送りください"
   },
-  "home": {
-    "title": "こんにちは！👋",
-    "hint": "ここが{{app}}のおうちです。Wellbitsのアプリはここから始まります。"
-  },
   "meals": {
     "breakfast": "朝ごはん",
     "lunch": "昼ごはん",
     "dinner": "夜ごはん"
-  }
+  },
+  "today": {
+    "welcomeTitle": "ようこそ！ 🐾",
+    "welcomeHint": "犬や猫などのペットを登録して、毎日のお世話、健康のお知らせ、体重をまとめて管理しましょう。",
+    "alreadyDone": "今日はもう済んでいます",
+    "allDone": "{{name}}の今日のお世話は完了！ 🎉",
+    "undone": "チェックを1つ取り消しました",
+    "happy": "今日は全部できたよ、ごきげん！ 💖",
+    "progress": "今日 {{total}}件中{{done}}件完了",
+    "streak_other": "{{count}}日連続",
+    "birthdayToday_other": "{{name}}、お誕生日おめでとう！ 今日で{{count}}歳 🎉",
+    "birthdaySoon_other": "{{name}}の誕生日まであと{{count}}日",
+    "tasks": "今日のお世話",
+    "editTasks": "お世話を編集",
+    "tickHint": "タップでチェック · 長押しで取り消し",
+    "noTasks": "まだお世話がありません。タップしてごはんや散歩を追加しましょう。",
+    "upcoming": "もうすぐ",
+    "noUpcoming": "7日以内の予定はありません。"
+  },
+  "tasks": {
+    "feed": "ごはん",
+    "water": "お水交換",
+    "walk": "散歩",
+    "litter": "トイレ掃除",
+    "play": "遊び",
+    "brush": "ブラッシング",
+    "meds": "お薬",
+    "clean": "ケージ掃除",
+    "custom": "その他"
+  },
+  "careKinds": {
+    "vaccine": "ワクチン",
+    "deworm": "虫下し",
+    "flea": "ノミ・ダニ予防",
+    "vet": "健康診断",
+    "grooming": "トリミング",
+    "bath": "シャンプー",
+    "nails": "爪切り",
+    "dental": "歯のケア",
+    "meds": "お薬",
+    "custom": "その他"
+  },
+  "care": {
+    "doneToast": "完了！ 次の日にちをセットしました 👍",
+    "add": "お知らせ",
+    "late_other": "{{count}}日遅れ",
+    "today": "今日",
+    "inDays_other": "あと{{count}}日",
+    "done": "完了",
+    "title": "お知らせ",
+    "suggest": "{{name}}によくある予定",
+    "suggestHint": "タップして、獣医さんに言われた日にちを入れましょう。",
+    "groups": {
+      "overdue": "期限切れ",
+      "week": "7日以内",
+      "later": "その先"
+    },
+    "every_other": "{{count}}日ごと",
+    "empty": "まだお知らせがありません。ワクチンや通院を登録して忘れないようにしましょう。",
+    "emptyNoPets": "まずペットを登録してください。"
+  },
+  "species": {
+    "dog": "犬",
+    "cat": "猫",
+    "rabbit": "うさぎ",
+    "hamster": "ハムスター",
+    "guineaPig": "モルモット",
+    "bird": "鳥",
+    "fish": "魚",
+    "turtle": "カメ"
+  },
+  "coats": {
+    "ginger": "茶トラ",
+    "cream": "クリーム",
+    "brown": "ブラウン",
+    "grey": "グレー",
+    "black": "ブラック",
+    "white": "ホワイト"
+  },
+  "sexes": {
+    "female": "女の子",
+    "male": "男の子",
+    "unknown": "わからない"
+  },
+  "petEdit": {
+    "nameRequired": "名前をつけてください",
+    "birthInvalid": "過去の日付を選んでください",
+    "saved": "保存しました",
+    "added": "ようこそ、{{name}}！ 🐾",
+    "removeConfirm": "{{name}}を削除しますか？",
+    "removeHint": "お世話、お知らせ、体重、記録も削除されます。",
+    "titleEdit": "ペットを編集",
+    "titleNew": "新しいペット",
+    "saveEdit": "変更を保存",
+    "save": "登録する",
+    "remove": "削除する",
+    "name": "名前",
+    "namePlaceholder": "例：もち",
+    "species": "種類",
+    "coat": "毛色",
+    "sex": "性別",
+    "breed": "品種（任意）",
+    "breedPlaceholder": "例：コーギー",
+    "knowBirth": "誕生日がわかる",
+    "birth": "誕生日"
+  },
+  "passport": {
+    "title": "ペットパスポート",
+    "age": "年齢",
+    "humanAge": "人間年齢",
+    "humanYears_other": "約{{count}}歳",
+    "weight": "体重"
+  },
+  "age": {
+    "months_other": "{{count}}か月",
+    "years_other": "{{count}}歳"
+  },
+  "pets": {
+    "title": "うちの子",
+    "add": "ペットを追加",
+    "addHint": "犬、猫、うさぎ、ハムスター、鳥、魚、カメ"
+  },
+  "reminder": {
+    "titleRequired": "お知らせの名前を入れてください",
+    "saved": "保存しました",
+    "removeConfirm": "このお知らせを削除しますか？",
+    "titleEdit": "お知らせを編集",
+    "titleNew": "新しいお知らせ",
+    "save": "保存",
+    "pet": "対象",
+    "kind": "種類",
+    "titleLabel": "名前",
+    "titleOptional": "名前（任意）",
+    "titlePlaceholder": "例：狂犬病ワクチン",
+    "due": "日にち",
+    "repeat": "くり返し",
+    "once": "1回だけ",
+    "notes": "メモ",
+    "notesPlaceholder": "薬の名前、量、病院…",
+    "vetHint": "ワクチン、虫下し、ノミ・ダニ予防はペットや薬によって違うので、獣医さんのスケジュールに従いましょう。"
+  },
+  "task": {
+    "titleNew": "新しいお世話",
+    "titleEdit": "お世話を編集",
+    "titleRequired": "お世話の名前を入れてください",
+    "saved": "保存しました",
+    "removeConfirm": "このお世話を削除しますか？",
+    "save": "保存",
+    "kind": "お世話",
+    "titleLabel": "名前",
+    "titleOptional": "名前（任意）",
+    "titlePlaceholder": "例：夜の散歩",
+    "times": "1日の回数",
+    "less": "減らす",
+    "more": "増やす"
+  },
+  "pet": {
+    "missing": "ペットが見つかりません",
+    "weightInvalid": "体重をkgで入力してください",
+    "weightSaved": "体重を保存しました",
+    "undoConfirm": "取り消しますか？",
+    "undoHint": "完了にする前の状態に戻ります。",
+    "undo": "取り消す",
+    "edit": "プロフィールを編集",
+    "routine": "毎日のお世話",
+    "addTask": "お世話",
+    "timesADay_other": "1日{{count}}回",
+    "weight": "体重",
+    "weightLabel": "体重（kg）",
+    "addWeight": "追加",
+    "history": "ケアの記録",
+    "dangerTitle": "絶対にあげないで",
+    "dangerHint": "ASPCAとAVMAの情報にもとづくもので、すべてではありません。食べてしまったらすぐ獣医さんへ。"
+  },
+  "danger": {
+    "chocolate": "🍫 チョコレート",
+    "grapes": "🍇 ぶどう・レーズン",
+    "onion": "🧅 玉ねぎ・にんにく",
+    "xylitol": "🍬 キシリトール（シュガーレスガム）",
+    "alcohol": "🍺 アルコール",
+    "caffeine": "☕ コーヒー・お茶",
+    "macadamia": "🌰 マカダミアナッツ",
+    "cookedBones": "🦴 加熱した骨",
+    "lilies": "🌷 ユリ（花粉も）",
+    "rawDough": "🍞 イースト入りの生地",
+    "avocado": "🥑 アボカド",
+    "iceberg": "🥬 レタス",
+    "salt": "🧂 塩分の多い食べ物"
+  },
+  "legalNote": "一般的なお世話のヒントで、獣医学的アドバイスではありません。Petwellは医療機器ではありません。必ず獣医さんの指示に従ってください。"
 }

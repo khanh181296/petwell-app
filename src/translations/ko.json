@@ -17,8 +17,10 @@
     "servings_other": "{{count}}인분"
   },
   "tabs": {
-    "home": "홈",
-    "settings": "설정"
+    "home": "오늘",
+    "settings": "설정",
+    "care": "알림",
+    "pets": "반려동물"
   },
   "settings": {
     "title": "설정",
@@ -48,8 +50,9 @@
     "deleteDataMessage": "이 휴대폰의 모든 데이터와 설정이 삭제되며 복구할 수 없어요."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "오늘의 시간이에요. 눌러서 열어 보세요."
+    "title": "오늘의 반려동물 케어 🐾",
+    "more_other": "외 {{count}}개",
+    "birthday": "🎂 오늘은 {{name}}의 생일이에요!"
   },
   "validation": {
     "required": "필수 입력 항목이에요"
@@ -161,8 +164,8 @@
   },
   "welcome": {
     "languageTitle": "{{app}}에 오신 걸 환영해요",
-    "languageHint": "하루를 조금 더 편하게 해 주는 작은 도구. 언어를 선택하세요.",
-    "remindersHint": "하루 한 번 부드러운 알림",
+    "languageHint": "매일 건강하고 행복한 반려동물. 언어를 골라 주세요.",
+    "remindersHint": "예방접종, 외부 구충, 병원 가는 날 아침에 알려 드려요",
     "next": "다음",
     "start": "시작해요!"
   },
@@ -187,13 +190,198 @@
     "noEmail": "의견함이 아직 설정되지 않았어요.",
     "noMailApp": "이메일 앱이 없어요. {{email}}로 보내 주세요"
   },
-  "home": {
-    "title": "안녕하세요! 👋",
-    "hint": "여기가 {{app}}의 집이에요. 모든 Wellbits 앱은 여기서 시작해요."
-  },
   "meals": {
     "breakfast": "아침",
     "lunch": "점심",
     "dinner": "저녁"
-  }
+  },
+  "today": {
+    "welcomeTitle": "환영해요! 🐾",
+    "welcomeHint": "강아지, 고양이 등 반려동물을 추가하고 하루 일과, 건강 알림, 체중을 한곳에서 관리하세요.",
+    "alreadyDone": "오늘은 이미 다 했어요",
+    "allDone": "{{name}} 오늘 케어 완료! 🎉",
+    "undone": "체크 하나를 취소했어요",
+    "happy": "오늘 할 일 끝, 행복한 아이! 💖",
+    "progress": "오늘 {{total}}개 중 {{done}}개 완료",
+    "streak_other": "{{count}}일 연속",
+    "birthdayToday_other": "{{name}} 생일 축하해! 오늘 {{count}}살 🎉",
+    "birthdaySoon_other": "{{count}}일 뒤 {{name}}의 생일이에요",
+    "tasks": "오늘",
+    "editTasks": "일과 수정",
+    "tickHint": "눌러서 체크 · 길게 눌러 취소",
+    "noTasks": "아직 일과가 없어요. 눌러서 밥, 산책 등을 추가하세요.",
+    "upcoming": "다가오는 일정",
+    "noUpcoming": "다음 7일 동안 예정이 없어요."
+  },
+  "tasks": {
+    "feed": "밥 주기",
+    "water": "물 갈기",
+    "walk": "산책",
+    "litter": "화장실 청소",
+    "play": "놀이 시간",
+    "brush": "빗질",
+    "meds": "약 먹이기",
+    "clean": "케이지 청소",
+    "custom": "기타"
+  },
+  "careKinds": {
+    "vaccine": "예방접종",
+    "deworm": "구충",
+    "flea": "진드기·벼룩 예방",
+    "vet": "건강검진",
+    "grooming": "미용",
+    "bath": "목욕",
+    "nails": "발톱 깎기",
+    "dental": "양치·스케일링",
+    "meds": "약",
+    "custom": "기타"
+  },
+  "care": {
+    "doneToast": "완료! 다음 날짜를 정했어요 👍",
+    "add": "알림",
+    "late_other": "{{count}}일 지남",
+    "today": "오늘",
+    "inDays_other": "{{count}}일 후",
+    "done": "완료",
+    "title": "알림",
+    "suggest": "{{name}}에게 흔한 일정",
+    "suggestHint": "하나를 눌러 수의사가 알려 준 날짜를 정하세요.",
+    "groups": {
+      "overdue": "지난 일정",
+      "week": "다음 7일",
+      "later": "나중에"
+    },
+    "every_other": "{{count}}일마다",
+    "empty": "아직 알림이 없어요. 예방접종, 구충, 병원 일정을 추가해 놓치지 마세요.",
+    "emptyNoPets": "먼저 반려동물을 추가하세요."
+  },
+  "species": {
+    "dog": "강아지",
+    "cat": "고양이",
+    "rabbit": "토끼",
+    "hamster": "햄스터",
+    "guineaPig": "기니피그",
+    "bird": "새",
+    "fish": "물고기",
+    "turtle": "거북이"
+  },
+  "coats": {
+    "ginger": "치즈색",
+    "cream": "크림",
+    "brown": "갈색",
+    "grey": "회색",
+    "black": "검정",
+    "white": "흰색"
+  },
+  "sexes": {
+    "female": "여아",
+    "male": "남아",
+    "unknown": "모름"
+  },
+  "petEdit": {
+    "nameRequired": "이름을 지어 주세요",
+    "birthInvalid": "지난 날짜를 생일로 골라 주세요",
+    "saved": "저장했어요",
+    "added": "{{name}}, 환영해! 🐾",
+    "removeConfirm": "{{name}}을(를) 삭제할까요?",
+    "removeHint": "일과, 알림, 체중, 기록도 함께 삭제돼요.",
+    "titleEdit": "정보 수정",
+    "titleNew": "새 반려동물",
+    "saveEdit": "변경 저장",
+    "save": "추가하기",
+    "remove": "삭제하기",
+    "name": "이름",
+    "namePlaceholder": "예: 모찌",
+    "species": "종류",
+    "coat": "털 색",
+    "sex": "성별",
+    "breed": "품종 (선택)",
+    "breedPlaceholder": "예: 웰시코기",
+    "knowBirth": "생일을 알아요",
+    "birth": "생일"
+  },
+  "passport": {
+    "title": "반려동물 여권",
+    "age": "나이",
+    "humanAge": "사람 나이",
+    "humanYears_other": "약 {{count}}살",
+    "weight": "체중"
+  },
+  "age": {
+    "months_other": "{{count}}개월",
+    "years_other": "{{count}}살"
+  },
+  "pets": {
+    "title": "나의 반려동물",
+    "add": "반려동물 추가",
+    "addHint": "강아지, 고양이, 토끼, 햄스터, 새, 물고기, 거북이"
+  },
+  "reminder": {
+    "titleRequired": "알림 이름을 정해 주세요",
+    "saved": "알림을 저장했어요",
+    "removeConfirm": "이 알림을 삭제할까요?",
+    "titleEdit": "알림 수정",
+    "titleNew": "새 알림",
+    "save": "알림 저장",
+    "pet": "대상",
+    "kind": "종류",
+    "titleLabel": "이름",
+    "titleOptional": "이름 (선택)",
+    "titlePlaceholder": "예: 광견병 추가 접종",
+    "due": "날짜",
+    "repeat": "반복",
+    "once": "한 번",
+    "notes": "메모",
+    "notesPlaceholder": "약 이름, 용량, 병원…",
+    "vetHint": "예방접종, 구충, 외부기생충 예방은 반려동물과 제품에 따라 다르니 수의사 일정을 따르세요."
+  },
+  "task": {
+    "titleNew": "새 일과",
+    "titleEdit": "일과 수정",
+    "titleRequired": "일과 이름을 정해 주세요",
+    "saved": "저장했어요",
+    "removeConfirm": "이 일과를 삭제할까요?",
+    "save": "일과 저장",
+    "kind": "일과",
+    "titleLabel": "이름",
+    "titleOptional": "이름 (선택)",
+    "titlePlaceholder": "예: 저녁 산책",
+    "times": "하루 횟수",
+    "less": "줄이기",
+    "more": "늘리기"
+  },
+  "pet": {
+    "missing": "반려동물을 찾을 수 없어요",
+    "weightInvalid": "체중을 kg으로 입력하세요",
+    "weightSaved": "체중을 저장했어요",
+    "undoConfirm": "되돌릴까요?",
+    "undoHint": "완료 표시 전 상태로 알림이 돌아가요.",
+    "undo": "되돌리기",
+    "edit": "프로필 수정",
+    "routine": "하루 일과",
+    "addTask": "일과",
+    "timesADay_other": "하루 {{count}}번",
+    "weight": "체중",
+    "weightLabel": "체중 (kg)",
+    "addWeight": "추가",
+    "history": "케어 기록",
+    "dangerTitle": "절대 주면 안 돼요",
+    "dangerHint": "ASPCA와 AVMA 지침 기준이며 전체 목록은 아니에요. 해로운 것을 먹었다면 바로 수의사에게 연락하세요."
+  },
+  "danger": {
+    "chocolate": "🍫 초콜릿",
+    "grapes": "🍇 포도·건포도",
+    "onion": "🧅 양파·마늘",
+    "xylitol": "🍬 자일리톨 (무설탕 껌)",
+    "alcohol": "🍺 술",
+    "caffeine": "☕ 커피·차",
+    "macadamia": "🌰 마카다미아",
+    "cookedBones": "🦴 익힌 뼈",
+    "lilies": "🌷 백합 (꽃가루도)",
+    "rawDough": "🍞 발효 중인 생반죽",
+    "avocado": "🥑 아보카도",
+    "iceberg": "🥬 양상추",
+    "salt": "🧂 짠 음식"
+  },
+  "legalNote": "일반적인 케어 팁이며 수의학적 조언이 아니에요. Petwell은 의료기기가 아니에요. 항상 수의사의 조언을 따르세요."
 }

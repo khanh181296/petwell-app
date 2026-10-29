@@ -18,8 +18,10 @@
     "servings_other": "{{count}} servings"
   },
   "tabs": {
-    "home": "Home",
-    "settings": "Settings"
+    "home": "Today",
+    "settings": "Settings",
+    "care": "Reminders",
+    "pets": "Pets"
   },
   "settings": {
     "title": "Settings",
@@ -49,8 +51,10 @@
     "deleteDataMessage": "All your data and settings on this phone will be deleted and can't be restored."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Your daily moment is ready. Tap to open."
+    "title": "Pet care today 🐾",
+    "more_one": "and {{count}} more",
+    "more_other": "and {{count}} more",
+    "birthday": "🎂 {{name}} has a birthday today!"
   },
   "validation": {
     "required": "This field is required"
@@ -162,8 +166,8 @@
   },
   "welcome": {
     "languageTitle": "Welcome to {{app}}",
-    "languageHint": "Small tools that make every day easier. Pick your language.",
-    "remindersHint": "A gentle daily reminder",
+    "languageHint": "Happy, healthy pets, one day at a time. Pick your language.",
+    "remindersHint": "A morning reminder on days when vaccines, flea care or vet visits are due",
     "next": "Next",
     "start": "Let’s go!"
   },
@@ -188,13 +192,208 @@
     "noEmail": "The feedback box is not set up yet.",
     "noMailApp": "No email app found. Write to us at {{email}}"
   },
-  "home": {
-    "title": "Hello! 👋",
-    "hint": "This is where {{app}} lives. Every Wellbits app starts here."
-  },
   "meals": {
     "breakfast": "Breakfast",
     "lunch": "Lunch",
     "dinner": "Dinner"
-  }
+  },
+  "today": {
+    "welcomeTitle": "Welcome! 🐾",
+    "welcomeHint": "Add your dog, cat or any pet and keep their day, health reminders and weight in one place.",
+    "alreadyDone": "All done for today already",
+    "allDone": "{{name}} is all set for today! 🎉",
+    "undone": "Took back one tick",
+    "happy": "All done today, happy pet! 💖",
+    "progress": "{{done}} of {{total}} done today",
+    "streak_one": "{{count}} day streak",
+    "streak_other": "{{count}} day streak",
+    "birthdayToday_one": "Happy birthday {{name}}! {{count}} year old today 🎉",
+    "birthdayToday_other": "Happy birthday {{name}}! {{count}} years old today 🎉",
+    "birthdaySoon_one": "{{name}}'s birthday is in {{count}} day",
+    "birthdaySoon_other": "{{name}}'s birthday is in {{count}} days",
+    "tasks": "Today",
+    "editTasks": "Edit routine",
+    "tickHint": "Tap to tick · hold to undo",
+    "noTasks": "No daily tasks yet. Tap to add feeding, walks and more.",
+    "upcoming": "Coming up",
+    "noUpcoming": "Nothing due in the next week."
+  },
+  "tasks": {
+    "feed": "Feed",
+    "water": "Fresh water",
+    "walk": "Walk",
+    "litter": "Litter box",
+    "play": "Play time",
+    "brush": "Brush",
+    "meds": "Medicine",
+    "clean": "Clean cage",
+    "custom": "Other"
+  },
+  "careKinds": {
+    "vaccine": "Vaccination",
+    "deworm": "Deworming",
+    "flea": "Flea & tick",
+    "vet": "Vet check-up",
+    "grooming": "Grooming",
+    "bath": "Bath",
+    "nails": "Nail trim",
+    "dental": "Teeth cleaning",
+    "meds": "Medicine",
+    "custom": "Other"
+  },
+  "care": {
+    "doneToast": "Done! The next date is set 👍",
+    "add": "Reminder",
+    "late_one": "{{count}} day late",
+    "late_other": "{{count}} days late",
+    "today": "Today",
+    "inDays_one": "In {{count}} day",
+    "inDays_other": "In {{count}} days",
+    "done": "Done",
+    "title": "Reminders",
+    "suggest": "Common for {{name}}",
+    "suggestHint": "Tap one, then set the date your vet gave you.",
+    "groups": {
+      "overdue": "Overdue",
+      "week": "Next 7 days",
+      "later": "Later"
+    },
+    "every_one": "Every {{count}} day",
+    "every_other": "Every {{count}} days",
+    "empty": "No reminders yet. Add vaccines, flea care or vet visits so you never miss one.",
+    "emptyNoPets": "Add a pet first."
+  },
+  "species": {
+    "dog": "Dog",
+    "cat": "Cat",
+    "rabbit": "Rabbit",
+    "hamster": "Hamster",
+    "guineaPig": "Guinea pig",
+    "bird": "Bird",
+    "fish": "Fish",
+    "turtle": "Turtle"
+  },
+  "coats": {
+    "ginger": "Ginger",
+    "cream": "Cream",
+    "brown": "Brown",
+    "grey": "Grey",
+    "black": "Black",
+    "white": "White"
+  },
+  "sexes": {
+    "female": "Girl",
+    "male": "Boy",
+    "unknown": "Not sure"
+  },
+  "petEdit": {
+    "nameRequired": "Give your pet a name",
+    "birthInvalid": "Please pick a date of birth in the past",
+    "saved": "Saved",
+    "added": "Welcome, {{name}}! 🐾",
+    "removeConfirm": "Remove {{name}}?",
+    "removeHint": "Their routine, reminders, weights and history will be removed too.",
+    "titleEdit": "Edit pet",
+    "titleNew": "New pet",
+    "saveEdit": "Save changes",
+    "save": "Add pet",
+    "remove": "Remove pet",
+    "name": "Name",
+    "namePlaceholder": "e.g. Mochi",
+    "species": "Species",
+    "coat": "Coat colour",
+    "sex": "Sex",
+    "breed": "Breed (optional)",
+    "breedPlaceholder": "e.g. Corgi",
+    "knowBirth": "I know the birthday",
+    "birth": "Date of birth"
+  },
+  "passport": {
+    "title": "Pet passport",
+    "age": "Age",
+    "humanAge": "Human years",
+    "humanYears_one": "~{{count}} year",
+    "humanYears_other": "~{{count}} years",
+    "weight": "Weight"
+  },
+  "age": {
+    "months_one": "{{count}} month",
+    "months_other": "{{count}} months",
+    "years_one": "{{count}} year",
+    "years_other": "{{count}} years"
+  },
+  "pets": {
+    "title": "My pets",
+    "add": "Add a pet",
+    "addHint": "Dogs, cats, rabbits, hamsters, birds, fish and turtles"
+  },
+  "reminder": {
+    "titleRequired": "Give this reminder a name",
+    "saved": "Reminder saved",
+    "removeConfirm": "Delete this reminder?",
+    "titleEdit": "Edit reminder",
+    "titleNew": "New reminder",
+    "save": "Save reminder",
+    "pet": "For",
+    "kind": "Type",
+    "titleLabel": "Name",
+    "titleOptional": "Name (optional)",
+    "titlePlaceholder": "e.g. Rabies booster",
+    "due": "Due date",
+    "repeat": "Repeat",
+    "once": "Once",
+    "notes": "Notes",
+    "notesPlaceholder": "Product, dose, clinic…",
+    "vetHint": "Follow your vet’s schedule for vaccines, deworming and flea care: it depends on your pet and the product."
+  },
+  "task": {
+    "titleNew": "New daily task",
+    "titleEdit": "Edit task",
+    "titleRequired": "Give this task a name",
+    "saved": "Saved",
+    "removeConfirm": "Delete this task?",
+    "save": "Save task",
+    "kind": "Task",
+    "titleLabel": "Name",
+    "titleOptional": "Name (optional)",
+    "titlePlaceholder": "e.g. Evening walk",
+    "times": "Times a day",
+    "less": "Fewer",
+    "more": "More"
+  },
+  "pet": {
+    "missing": "Pet not found",
+    "weightInvalid": "Enter a weight in kilograms",
+    "weightSaved": "Weight saved",
+    "undoConfirm": "Undo this?",
+    "undoHint": "The reminder goes back to how it was before you marked it done.",
+    "undo": "Undo",
+    "edit": "Edit profile",
+    "routine": "Daily routine",
+    "addTask": "Task",
+    "timesADay_one": "{{count}}× a day",
+    "timesADay_other": "{{count}}× a day",
+    "weight": "Weight",
+    "weightLabel": "Weight (kg)",
+    "addWeight": "Add",
+    "history": "Care history",
+    "dangerTitle": "Never feed",
+    "dangerHint": "Based on ASPCA and AVMA guidance; not a complete list. If your pet ate something harmful, call your vet or an animal poison line straight away."
+  },
+  "danger": {
+    "chocolate": "🍫 Chocolate",
+    "grapes": "🍇 Grapes & raisins",
+    "onion": "🧅 Onion & garlic",
+    "xylitol": "🍬 Xylitol (sugar-free gum)",
+    "alcohol": "🍺 Alcohol",
+    "caffeine": "☕ Coffee & tea",
+    "macadamia": "🌰 Macadamia nuts",
+    "cookedBones": "🦴 Cooked bones",
+    "lilies": "🌷 Lilies (even pollen)",
+    "rawDough": "🍞 Raw yeast dough",
+    "avocado": "🥑 Avocado",
+    "iceberg": "🥬 Iceberg lettuce",
+    "salt": "🧂 Salty food"
+  },
+  "legalNote": "General care tips, not veterinary advice. Petwell is not a medical device. Always follow your vet’s advice."
 }

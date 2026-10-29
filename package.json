@@ -1,5 +1,5 @@
 {
-  "name": "wellbits-app",
+  "name": "petwell",
   "main": "index.ts",
   "version": "1.0.0",
   "dependencies": {

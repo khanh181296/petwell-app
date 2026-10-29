@@ -91,6 +91,10 @@ function RootLayout() {
       <Stack screenOptions={{ headerShown: false }}>
         <Stack.Screen name="(app)" />
         <Stack.Screen name="body" />
+        <Stack.Screen name="pet" />
+        <Stack.Screen name="pet-edit" />
+        <Stack.Screen name="task" />
+        <Stack.Screen name="reminder" />
         <Stack.Screen name="licenses" />
         <Stack.Screen name="feedback" />
         <Stack.Screen name="legal/[doc]" />
