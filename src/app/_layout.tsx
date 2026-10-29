@@ -95,6 +95,7 @@ function RootLayout() {
         <Stack.Screen name="pet-edit" />
         <Stack.Screen name="task" />
         <Stack.Screen name="reminder" />
+        <Stack.Screen name="about" />
         <Stack.Screen name="licenses" />
         <Stack.Screen name="feedback" />
         <Stack.Screen name="legal/[doc]" />

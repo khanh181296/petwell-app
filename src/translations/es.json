@@ -48,7 +48,8 @@
     "terms": "Condiciones de uso",
     "deleteData": "Borrar todos mis datos",
     "deleteDataConfirm": "¿Borrar todos tus datos?",
-    "deleteDataMessage": "Todos tus datos y ajustes de este teléfono se borrarán y no se podrán recuperar."
+    "deleteDataMessage": "Todos tus datos y ajustes de este teléfono se borrarán y no se podrán recuperar.",
+    "about": "Acerca de"
   },
   "reminders": {
     "title": "Cuidados de hoy 🐾",
@@ -403,5 +404,9 @@
     "iceberg": "🥬 Lechuga iceberg",
     "salt": "🧂 Comida salada"
   },
-  "legalNote": "Consejos generales, no es consejo veterinario. Petwell no es un dispositivo médico. Sigue siempre a tu veterinario."
+  "legalNote": "Consejos generales, no es consejo veterinario. Petwell no es un dispositivo médico. Sigue siempre a tu veterinario.",
+  "about": {
+    "version": "Versión {{version}}",
+    "madeBy": "Hecho con 💛 por Wellbits Studio"
+  }
 }

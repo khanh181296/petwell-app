@@ -47,7 +47,8 @@
     "terms": "使用条款",
     "deleteData": "删除我的所有数据",
     "deleteDataConfirm": "删除所有数据？",
-    "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。"
+    "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。",
+    "about": "关于"
   },
   "reminders": {
     "title": "今天的宠物护理 🐾",
@@ -390,5 +391,9 @@
     "iceberg": "🥬 球生菜",
     "salt": "🧂 太咸的食物"
   },
-  "legalNote": "仅为一般护理建议，并非兽医意见。Petwell 不是医疗器械。请始终遵循兽医的建议。"
+  "legalNote": "仅为一般护理建议，并非兽医意见。Petwell 不是医疗器械。请始终遵循兽医的建议。",
+  "about": {
+    "version": "版本 {{version}}",
+    "madeBy": "Wellbits Studio 用 💛 打造"
+  }
 }
