@@ -44,7 +44,7 @@ export const TASK_EMOJI: Record<TaskKind, string> = {
   walk: '🦮',
   litter: '🧹',
   play: '🎾',
-  brush: '🪥',
+  brush: '✨',
   meds: '💊',
   clean: '🧽',
   custom: '⭐',
