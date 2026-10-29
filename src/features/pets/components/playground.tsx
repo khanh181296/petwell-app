@@ -24,7 +24,7 @@ export function Playground({ children }: PropsWithChildren) {
       >
         <Circle cx={318} cy={34} r={18} fill={dark ? '#FFF3C4' : '#FFD66B'} />
         <Path
-          d="M30 50 Q36 34 54 38 Q62 24 80 32 Q96 30 96 46 Q100 58 84 58 H40 Q26 58 30 50 Z"
+          d="M200 40 Q206 24 224 28 Q232 14 250 22 Q266 20 266 36 Q270 48 254 48 H210 Q196 48 200 40 Z"
           fill="#FFFFFF"
           opacity={dark ? 0.15 : 0.8}
         />
