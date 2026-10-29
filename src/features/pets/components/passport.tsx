@@ -58,11 +58,14 @@ export function Passport({
   index,
   weight,
   cheerKey = 0,
+  still = false,
 }: {
   pet: Pet
   index: number
   weight?: number
   cheerKey?: number
+  /** Keeps the portrait still, for cards in a list */
+  still?: boolean
 }) {
   const { t } = useTranslation()
   const ageLabel = useAgeLabel()
@@ -101,7 +104,13 @@ export function Passport({
       </LinearGradient>
       <View className="flex-row gap-3 px-4 pb-4">
         <View className="-mt-14 rounded-3xl border-4 border-card bg-cream">
-          <PetArt species={pet.species} coat={pet.coat} size={104} cheerKey={cheerKey} />
+          <PetArt
+            species={pet.species}
+            coat={pet.coat}
+            size={104}
+            cheerKey={cheerKey}
+            still={still}
+          />
         </View>
         <View className="flex-1 gap-0.5 pt-2">
           <Text variant="h2" numberOfLines={1}>

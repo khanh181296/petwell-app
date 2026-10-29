@@ -6,7 +6,10 @@ import type { Reminder } from '@/lib/reminders'
 /** Names shown in a reminder before the rest are counted */
 const SHOWN = 3
 
-/** A morning reminder for the next week on days when care is due, plus pets' birthdays */
+/**
+ * A morning reminder for the next week on days when care is due, plus pets' birthdays.
+ * Overdue care keeps coming back every morning until it is marked done.
+ */
 export const appReminders = (now = new Date()): Reminder[] => {
   const { pets, care } = usePetStore.getState()
   const [hours = 8, minutes = 0] = (BRAND.reminderTimes[0] ?? '08:00').split(':').map(Number)
@@ -18,8 +21,7 @@ export const appReminders = (now = new Date()): Reminder[] => {
     date.setHours(hours, minutes, 0, 0)
     if (date <= now) continue
     const key = dayKey(date)
-    // Only what falls due that day; overdue care was already announced on its own day
-    const due = dueBy(care, key).filter((item) => item.due === key)
+    const due = dueBy(care, key)
     const birthdays = pets.filter((pet) => pet.birth && nextBirthday(pet.birth, date).day === key)
     if (!due.length && !birthdays.length) continue
     const lines = due

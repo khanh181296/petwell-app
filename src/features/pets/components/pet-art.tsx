@@ -286,18 +286,22 @@ export function PetArt({
   size = 120,
   sleepy = false,
   cheerKey = 0,
+  still = false,
 }: {
   species: Species
   coat: Coat
   size?: number
   sleepy?: boolean
   cheerKey?: number
+  /** No breathing or wagging: for small pictures in lists, to spare the battery */
+  still?: boolean
 }) {
   const colors = COAT_COLOR[coat]
   const breathe = useSharedValue(0)
   const wag = useSharedValue(0)
   const hop = useSharedValue(0)
   useEffect(() => {
+    if (still) return
     breathe.value = withRepeat(
       withTiming(1, { duration: 1800, easing: Easing.inOut(Easing.sin) }),
       -1,
@@ -308,7 +312,7 @@ export function PetArt({
       -1,
       true,
     )
-  }, [breathe, wag, sleepy])
+  }, [breathe, wag, sleepy, still])
   useEffect(() => {
     if (!cheerKey) return
     hop.value = withSequence(

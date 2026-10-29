@@ -22,7 +22,7 @@ export default function PetsScreen() {
           testID={`pet-${pet.id}`}
           className="active:scale-[0.98]"
         >
-          <Passport pet={pet} index={index} weight={weightsOf(weights, pet.id).at(-1)?.kg} />
+          <Passport pet={pet} index={index} weight={weightsOf(weights, pet.id).at(-1)?.kg} still />
         </Pressable>
       ))}
       <Pressable
@@ -32,8 +32,8 @@ export default function PetsScreen() {
         className="flex-row items-center gap-3 rounded-3xl border-2 border-dashed border-primary/50 bg-secondary/60 p-4 active:opacity-80"
       >
         <View className="flex-row">
-          <PetArt species="dog" coat="ginger" size={60} />
-          <PetArt species="cat" coat="grey" size={60} />
+          <PetArt species="dog" coat="ginger" size={60} still />
+          <PetArt species="cat" coat="grey" size={60} still />
         </View>
         <View className="flex-1">
           <Text variant="h3">➕ {t('pets.add')}</Text>

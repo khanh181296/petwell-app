@@ -128,7 +128,7 @@ export default function TodayScreen() {
             }
           >
             <View className="rounded-full bg-cream">
-              <PetArt species={item.species} coat={item.coat} size={36} />
+              <PetArt species={item.species} coat={item.coat} size={36} still />
             </View>
             <Text
               variant="label"

@@ -114,7 +114,9 @@ export default function CareScreen() {
                       className="flex-1 flex-row items-center gap-3 active:opacity-70"
                     >
                       <View className="rounded-2xl bg-cream">
-                        {pet ? <PetArt species={pet.species} coat={pet.coat} size={44} /> : null}
+                        {pet ? (
+                          <PetArt species={pet.species} coat={pet.coat} size={44} still />
+                        ) : null}
                       </View>
                       <View className="flex-1">
                         <Text variant="label" numberOfLines={1}>

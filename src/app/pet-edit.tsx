@@ -143,7 +143,7 @@ export default function PetEditScreen() {
                 : 'w-[23%] items-center rounded-2xl border-2 border-transparent bg-muted py-1'
             }
           >
-            <PetArt species={value} coat={coat} size={56} />
+            <PetArt species={value} coat={coat} size={56} still />
             <Text variant="caption" numberOfLines={1}>
               {t(`species.${value}`)}
             </Text>
