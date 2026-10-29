@@ -107,12 +107,14 @@ export const usePetStore = create<PetState>()(
       saveTask: ({ id, ...task }) => {
         const times = Math.min(6, Math.max(1, task.times))
         const title = task.title?.trim() || undefined
+        // One reminder time per repetition, sorted through the day; none means no reminders
+        const remind = task.remind?.length ? [...task.remind].slice(0, times).sort() : undefined
         set({
           tasks: id
             ? get().tasks.map((other) =>
-                other.id === id ? { ...other, ...task, title, times } : other,
+                other.id === id ? { ...other, ...task, title, times, remind } : other,
               )
-            : [...get().tasks, { ...task, title, times, id: newId() }],
+            : [...get().tasks, { ...task, title, times, remind, id: newId() }],
         })
       },
       removeTask: (id) =>

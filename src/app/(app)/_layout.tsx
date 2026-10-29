@@ -14,7 +14,10 @@ function useReminderSync() {
     () =>
       usePetStore.subscribe((state, previous) => {
         if (
-          (state.care === previous.care && state.pets === previous.pets) ||
+          (state.care === previous.care &&
+            state.pets === previous.pets &&
+            state.tasks === previous.tasks &&
+            state.log === previous.log) ||
           !useAppStore.getState().remindersEnabled
         )
           return

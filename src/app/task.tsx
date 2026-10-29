@@ -7,8 +7,17 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context'
 
 import { dialog, toast } from '@/components/feedback'
 import { SubScreen } from '@/components/layout/sub-screen'
-import { Button, Chip, Icon, Input, Text } from '@/components/ui'
-import { TASK_EMOJI, TASK_KINDS, type TaskKind, usePetStore } from '@/features/pets'
+import { Button, Chip, Icon, Input, Switch, Text } from '@/components/ui'
+import { appReminders, useAppStore } from '@/features/app'
+import {
+  shiftTime,
+  TASK_EMOJI,
+  TASK_KINDS,
+  type TaskKind,
+  usePetStore,
+  usualTimes,
+} from '@/features/pets'
+import { enableReminders } from '@/lib/reminders'
 
 /** Most times a task can repeat in a day */
 const MAX_TIMES = 6
@@ -24,6 +33,13 @@ export default function TaskScreen() {
   const [kind, setKind] = useState<TaskKind>(existing?.kind ?? 'feed')
   const [title, setTitle] = useState(existing?.title ?? '')
   const [times, setTimes] = useState(existing?.times ?? 1)
+  const [notify, setNotify] = useState(Boolean(existing?.remind?.length))
+  const [slots, setSlots] = useState<string[]>(
+    existing?.remind ?? usualTimes(existing?.kind ?? 'feed', 6),
+  )
+  const remindersOn = useAppStore((state) => state.remindersEnabled)
+  // Always one time per repetition: keep the ones set, fill new ones with usual times
+  const shown = Array.from({ length: times }, (_, i) => slots[i] ?? usualTimes(kind, times)[i]!)
 
   if (!pet) {
     return (
@@ -38,7 +54,21 @@ export default function TaskScreen() {
       toast.error(t('task.titleRequired'))
       return
     }
-    usePetStore.getState().saveTask({ id: existing?.id, pet: pet.id, kind, title, times })
+    usePetStore.getState().saveTask({
+      id: existing?.id,
+      pet: pet.id,
+      kind,
+      title,
+      times,
+      remind: notify ? shown : undefined,
+    })
+    // Timed reminders need notifications on: ask now rather than staying silent
+    if (notify && !remindersOn) {
+      void enableReminders(appReminders()).then((granted) => {
+        useAppStore.getState().setRemindersEnabled(granted)
+        if (!granted) toast.info(t('settings.remindersDenied'))
+      })
+    }
     toast.success(t('task.saved'))
     router.back()
   }
@@ -77,7 +107,11 @@ export default function TaskScreen() {
               emoji={TASK_EMOJI[value]}
               label={t(`tasks.${value}`)}
               selected={kind === value}
-              onPress={() => setKind(value)}
+              onPress={() => {
+                setKind(value)
+                // A new kind brings its own usual times, unless they were already set by hand
+                if (!existing?.remind) setSlots(usualTimes(value, 6))
+              }}
             />
           ))}
         </View>
@@ -113,6 +147,68 @@ export default function TaskScreen() {
           </Pressable>
         </View>
       </View>
+
+      <View className="gap-3 rounded-3xl bg-sky/20 p-4">
+        <View className="flex-row items-center gap-3">
+          <View className="flex-1">
+            <Text variant="label">🔔 {t('task.notify')}</Text>
+            <Text variant="caption" tone="muted">
+              {t('task.notifyHint')}
+            </Text>
+          </View>
+          <Switch
+            value={notify}
+            onValueChange={setNotify}
+            accessibilityLabel={t('task.notify')}
+            testID="task-notify"
+          />
+        </View>
+        {notify &&
+          shown.map((time, index) => (
+            <View key={index} className="flex-row items-center gap-3">
+              <Text className="flex-1">{t('task.timeN', { count: index + 1 })}</Text>
+              <TimeStep
+                label={t('task.earlier')}
+                icon={Minus}
+                onPress={() =>
+                  setSlots(shown.map((slot, i) => (i === index ? shiftTime(slot, -15) : slot)))
+                }
+              />
+              <Text variant="h3" className="min-w-16 text-center" testID={`task-time-${index}`}>
+                {time}
+              </Text>
+              <TimeStep
+                label={t('task.later')}
+                icon={Plus}
+                onPress={() =>
+                  setSlots(shown.map((slot, i) => (i === index ? shiftTime(slot, 15) : slot)))
+                }
+              />
+            </View>
+          ))}
+      </View>
     </SubScreen>
+  )
+}
+
+function TimeStep({
+  label,
+  icon,
+  onPress,
+}: {
+  label: string
+  icon: typeof Plus
+  onPress: () => void
+}) {
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      onPress={onPress}
+      hitSlop={6}
+      className="size-9 items-center justify-center rounded-full bg-card active:scale-90"
+    >
+      <Icon as={icon} size={16} color="foreground" />
+    </Pressable>
   )
 }

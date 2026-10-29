@@ -52,7 +52,9 @@
   "reminders": {
     "title": "오늘의 반려동물 케어 🐾",
     "more_other": "외 {{count}}개",
-    "birthday": "🎂 오늘은 {{name}}의 생일이에요!"
+    "birthday": "🎂 오늘은 {{name}}의 생일이에요!",
+    "taskTitle": "🐾 {{task}}: {{name}}",
+    "taskBody": "{{name}} {{task}} 시간이에요. 다 하면 체크해 주세요!"
   },
   "validation": {
     "required": "필수 입력 항목이에요"
@@ -348,7 +350,12 @@
     "titlePlaceholder": "예: 저녁 산책",
     "times": "하루 횟수",
     "less": "줄이기",
-    "more": "늘리기"
+    "more": "늘리기",
+    "notify": "시간 맞춰 알림",
+    "notifyHint": "정한 시간에 알림, 이미 했으면 건너뛰어요",
+    "timeN_other": "{{count}}번째",
+    "earlier": "15분 앞당기기",
+    "later": "15분 늦추기"
   },
   "pet": {
     "missing": "반려동물을 찾을 수 없어요",

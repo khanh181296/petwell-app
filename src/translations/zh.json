@@ -52,7 +52,9 @@
   "reminders": {
     "title": "今天的宠物护理 🐾",
     "more_other": "还有 {{count}} 项",
-    "birthday": "🎂 今天是{{name}}的生日！"
+    "birthday": "🎂 今天是{{name}}的生日！",
+    "taskTitle": "🐾 {{task}}：{{name}}",
+    "taskBody": "该给{{name}}{{task}}啦，完成后点一下打卡！"
   },
   "validation": {
     "required": "此项为必填"
@@ -348,7 +350,12 @@
     "titlePlaceholder": "例如：晚上遛狗",
     "times": "每天次数",
     "less": "减少",
-    "more": "增加"
+    "more": "增加",
+    "notify": "按时提醒",
+    "notifyHint": "到点提醒，已完成就跳过",
+    "timeN_other": "第 {{count}} 次",
+    "earlier": "提前 15 分钟",
+    "later": "推后 15 分钟"
   },
   "pet": {
     "missing": "找不到这只宠物",

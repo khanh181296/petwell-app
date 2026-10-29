@@ -287,5 +287,31 @@ jobs = dict(
     sfx_spin=sfx_spin, sfx_win=sfx_win, sfx_tap=sfx_tap, sfx_add=sfx_add,
     sfx_timer=sfx_timer, sfx_badge=sfx_badge, sfx_whoosh=sfx_whoosh,
 )
+
+# ---------------- notification chime ----------------
+
+def bark(pitch=1.0, dur=0.17, seed=3):
+    """A cartoon "woof": a voiced pitch drop with a breathy edge and a quick fade"""
+    rnd = random.Random(seed); n = int(dur * SR); out = []; phase = 0.0; lp = 0.0
+    for i in range(n):
+        t = i / SR; x = t / dur
+        f = pitch * (620 - 330 * x ** 0.6)
+        phase += 2 * math.pi * f / SR
+        voice = math.sin(phase) + 0.55 * math.sin(2 * phase) + 0.3 * math.sin(3 * phase) + 0.15 * math.sin(5 * phase)
+        lp = lp * 0.6 + rnd.uniform(-1, 1) * 0.4
+        env = min(1, i / (0.012 * SR)) * (1 - x) ** 1.4
+        out.append((voice * 0.8 + lp * 0.35) * env)
+    return out
+
+def notify_chime():
+    """Petwell's notification: two cute cartoon barks and a collar-bell jingle"""
+    tr = Track(1.2)
+    tr.add(0.0, bark(1.0, seed=3), 0.7, wrap=False)
+    tr.add(0.2, bark(1.12, 0.15, seed=5), 0.65, wrap=False)
+    for k, m in enumerate((91, 96)):
+        tr.add(0.46 + k * 0.07, bar(midi(m), 0.7, ((1, 1, 6), (2.76, 0.35, 10), (5.4, 0.12, 18))), 0.28, wrap=False)
+    return tr
+
+jobs.update(sfx_notify=notify_chime)
 only = sys.argv[2:] or list(jobs)
 for name in only: finish(jobs[name](), name, 0.7 if name.startswith('music') else 0.85)

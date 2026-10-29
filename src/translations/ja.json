@@ -52,7 +52,9 @@
   "reminders": {
     "title": "今日のペットケア 🐾",
     "more_other": "ほか{{count}}件",
-    "birthday": "🎂 今日は{{name}}の誕生日！"
+    "birthday": "🎂 今日は{{name}}の誕生日！",
+    "taskTitle": "🐾 {{task}}：{{name}}",
+    "taskBody": "{{name}}の{{task}}の時間です。済んだらタップしてね！"
   },
   "validation": {
     "required": "必須項目です"
@@ -348,7 +350,12 @@
     "titlePlaceholder": "例：夜の散歩",
     "times": "1日の回数",
     "less": "減らす",
-    "more": "増やす"
+    "more": "増やす",
+    "notify": "時間でお知らせ",
+    "notifyHint": "決めた時間にお知らせ、済んでいたらお休み",
+    "timeN_other": "{{count}}回目",
+    "earlier": "15分早く",
+    "later": "15分遅く"
   },
   "pet": {
     "missing": "ペットが見つかりません",

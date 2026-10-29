@@ -1,4 +1,5 @@
 import * as Notifications from 'expo-notifications'
+import { Platform } from 'react-native'
 
 export type Reminder = { id: string; date: Date; title: string; body: string; url: string }
 
@@ -6,10 +7,29 @@ Notifications.setNotificationHandler({
   handleNotification: async () => ({
     shouldShowBanner: true,
     shouldShowList: true,
-    shouldPlaySound: false,
+    shouldPlaySound: true,
     shouldSetBadge: false,
   }),
 })
+
+/** The app's own chime, bundled by the expo-notifications plugin (see app.config.ts) */
+const SOUND = 'notify.wav'
+
+/**
+ * Android plays a channel's sound, not the notification's, and a channel's sound cannot be
+ * changed once created; so reminders get their own channel, named after the sound.
+ */
+const CHANNEL = 'reminders-notify'
+
+async function ensureChannel() {
+  if (Platform.OS !== 'android') return
+  await Notifications.setNotificationChannelAsync(CHANNEL, {
+    name: 'Reminders',
+    importance: Notifications.AndroidImportance.HIGH,
+    sound: SOUND,
+    vibrationPattern: [0, 180, 120, 180],
+  })
+}
 
 /** Ask for permission (once) and schedule the given reminders. */
 export async function enableReminders(reminders: Reminder[]) {
@@ -23,11 +43,21 @@ export async function enableReminders(reminders: Reminder[]) {
 /** Replaces every scheduled reminder with `reminders`, one notification each. */
 export async function scheduleReminders(reminders: Reminder[]) {
   await disableReminders()
+  await ensureChannel()
   for (const reminder of reminders) {
     await Notifications.scheduleNotificationAsync({
       identifier: reminder.id,
-      content: { title: reminder.title, body: reminder.body, data: { url: reminder.url } },
-      trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: reminder.date },
+      content: {
+        title: reminder.title,
+        body: reminder.body,
+        data: { url: reminder.url },
+        sound: SOUND,
+      },
+      trigger: {
+        type: Notifications.SchedulableTriggerInputTypes.DATE,
+        date: reminder.date,
+        channelId: CHANNEL,
+      },
     })
   }
 }

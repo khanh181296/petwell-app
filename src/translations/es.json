@@ -54,7 +54,9 @@
     "title": "Cuidados de hoy 🐾",
     "more_one": "y {{count}} más",
     "more_other": "y {{count}} más",
-    "birthday": "🎂 ¡Hoy es el cumpleaños de {{name}}!"
+    "birthday": "🎂 ¡Hoy es el cumpleaños de {{name}}!",
+    "taskTitle": "🐾 {{task}}: {{name}}",
+    "taskBody": "Es hora de {{task}} para {{name}}. ¡Toca cuando esté hecho!"
   },
   "validation": {
     "required": "Este campo es obligatorio"
@@ -359,7 +361,13 @@
     "titlePlaceholder": "p. ej. Paseo de la tarde",
     "times": "Veces al día",
     "less": "Menos",
-    "more": "Más"
+    "more": "Más",
+    "notify": "Avisarme a una hora",
+    "notifyHint": "Un aviso a cada hora, que se salta si ya está hecho",
+    "timeN_one": "Vez {{count}}",
+    "timeN_other": "Vez {{count}}",
+    "earlier": "15 minutos antes",
+    "later": "15 minutos después"
   },
   "pet": {
     "missing": "Mascota no encontrada",

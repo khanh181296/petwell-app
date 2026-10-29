@@ -53,7 +53,9 @@
   "reminders": {
     "title": "Chăm thú cưng hôm nay 🐾",
     "more_other": "và {{count}} việc khác",
-    "birthday": "🎂 Hôm nay là sinh nhật {{name}}!"
+    "birthday": "🎂 Hôm nay là sinh nhật {{name}}!",
+    "taskTitle": "🐾 {{task}}: {{name}}",
+    "taskBody": "Đến giờ {{task}} cho {{name}} rồi. Xong thì chạm để đánh dấu nhé!"
   },
   "validation": {
     "required": "Không được để trống"
@@ -349,7 +351,12 @@
     "titlePlaceholder": "VD: Dạo buổi tối",
     "times": "Số lần mỗi ngày",
     "less": "Bớt",
-    "more": "Thêm"
+    "more": "Thêm",
+    "notify": "Nhắc theo giờ",
+    "notifyHint": "Báo đúng giờ, tự bỏ qua nếu đã làm xong",
+    "timeN_other": "Lần {{count}}",
+    "earlier": "Sớm hơn 15 phút",
+    "later": "Muộn hơn 15 phút"
   },
   "pet": {
     "missing": "Không tìm thấy thú cưng",

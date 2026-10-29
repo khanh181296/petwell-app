@@ -24,6 +24,8 @@ export type Task = {
   title?: string
   /** How many times a day */
   times: number
+  /** HH:mm for each time of the day, when the user wants a notification */
+  remind?: string[]
 }
 
 export type Done = { id: string; task: string; pet: string; at: number }

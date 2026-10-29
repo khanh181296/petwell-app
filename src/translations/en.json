@@ -54,7 +54,9 @@
     "title": "Pet care today 🐾",
     "more_one": "and {{count}} more",
     "more_other": "and {{count}} more",
-    "birthday": "🎂 {{name}} has a birthday today!"
+    "birthday": "🎂 {{name}} has a birthday today!",
+    "taskTitle": "🐾 {{task}}: {{name}}",
+    "taskBody": "Time for {{name}}’s {{task}}. Tap when it’s done!"
   },
   "validation": {
     "required": "This field is required"
@@ -359,7 +361,13 @@
     "titlePlaceholder": "e.g. Evening walk",
     "times": "Times a day",
     "less": "Fewer",
-    "more": "More"
+    "more": "More",
+    "notify": "Remind me at set times",
+    "notifyHint": "A notification at each time, skipped once it’s done",
+    "timeN_one": "Time {{count}}",
+    "timeN_other": "Time {{count}}",
+    "earlier": "15 minutes earlier",
+    "later": "15 minutes later"
   },
   "pet": {
     "missing": "Pet not found",

@@ -1,10 +1,45 @@
 import { BRAND } from '@/brand'
-import { dayKey, dueBy, nextBirthday, usePetStore } from '@/features/pets'
+import { dayKey, doneCount, dueBy, nextBirthday, usePetStore } from '@/features/pets'
 import { i18n } from '@/lib/i18n'
 import type { Reminder } from '@/lib/reminders'
 
 /** Names shown in a reminder before the rest are counted */
 const SHOWN = 3
+
+/** Days ahead that timed daily tasks are booked; the app books them again each time it opens */
+const TASK_DAYS = 3
+
+/** A notification at each reminder time of each daily task, skipping the ones already done today */
+function taskReminders(now: Date): Reminder[] {
+  const { pets, tasks, log } = usePetStore.getState()
+  const reminders: Reminder[] = []
+  for (const task of tasks) {
+    const pet = pets.find((item) => item.id === task.pet)
+    if (!pet || !task.remind?.length) continue
+    const name = task.title || i18n.t(`tasks.${task.kind}`)
+    for (let day = 0; day < TASK_DAYS; day++) {
+      const date = new Date(now)
+      date.setDate(now.getDate() + day)
+      const key = dayKey(date)
+      const done = day === 0 ? doneCount(log, task.id, key) : 0
+      task.remind.forEach((time, index) => {
+        const [hours = 8, minutes = 0] = time.split(':').map(Number)
+        const at = new Date(date)
+        at.setHours(hours, minutes, 0, 0)
+        // Earlier times are ticked first, so a tick covers the earliest reminder still open
+        if (at <= now || index < done) return
+        reminders.push({
+          id: `task-${task.id}-${key}-${index}`,
+          date: at,
+          title: i18n.t('reminders.taskTitle', { name: pet.name, task: name }),
+          body: i18n.t('reminders.taskBody', { name: pet.name, task: name.toLowerCase() }),
+          url: '/',
+        })
+      })
+    }
+  }
+  return reminders
+}
 
 /**
  * A morning reminder for the next week on days when care is due, plus pets' birthdays.
@@ -37,5 +72,5 @@ export const appReminders = (now = new Date()): Reminder[] => {
       url: '/care',
     })
   }
-  return reminders
+  return [...reminders, ...taskReminders(now)]
 }

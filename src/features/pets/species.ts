@@ -205,3 +205,28 @@ export const DANGER_FOODS: Partial<Record<Species, readonly DangerFood[]>> = {
   rabbit: ['chocolate', 'onion', 'avocado', 'iceberg'],
   bird: ['avocado', 'chocolate', 'caffeine', 'alcohol', 'salt'],
 }
+
+/** Usual times for each repetition of a task, used as the starting reminder times */
+const USUAL_TIMES: Partial<Record<TaskKind, readonly string[]>> = {
+  feed: ['07:00', '18:00', '12:00', '21:00'],
+  walk: ['06:30', '17:30', '12:00'],
+  meds: ['08:00', '20:00', '14:00'],
+  water: ['08:00', '17:00'],
+  litter: ['20:00', '08:00'],
+}
+
+/** Suggested reminder times for a task done `times` times a day */
+export function usualTimes(kind: TaskKind, times: number): string[] {
+  const usual = USUAL_TIMES[kind] ?? []
+  return Array.from(
+    { length: times },
+    (_, i) => usual[i] ?? `${String(Math.min(22, 8 + i * 4)).padStart(2, '0')}:00`,
+  )
+}
+
+/** Moves an HH:mm time by some minutes, wrapping round midnight */
+export function shiftTime(time: string, minutes: number) {
+  const [hours = 0, mins = 0] = time.split(':').map(Number)
+  const total = (((hours * 60 + mins + minutes) % 1440) + 1440) % 1440
+  return `${String(Math.floor(total / 60)).padStart(2, '0')}:${String(total % 60).padStart(2, '0')}`
+}
