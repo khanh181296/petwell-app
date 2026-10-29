@@ -78,11 +78,11 @@ export const CARE_KINDS: readonly CareKind[] = [
 export const CARE_EMOJI: Record<CareKind, string> = {
   vaccine: '💉',
   deworm: '🪱',
-  flea: '🐜',
+  flea: '🛡️',
   vet: '🩺',
   grooming: '✂️',
   bath: '🛁',
-  nails: '💅',
+  nails: '🐾',
   dental: '🦷',
   meds: '💊',
   custom: '📌',
